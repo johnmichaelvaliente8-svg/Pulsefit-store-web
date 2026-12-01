@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | PulseFit Gear & Sports Nutrition</title>
+  <meta name="description" content="Learn about PulseFit's mission to make durable gym equipment, breathable athletic outfits, and pure protein accessible to every athlete." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">PULSE<span>FIT</span></a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn">Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="section container">
+    <div class="about-grid">
+      <div>
+        <span class="badge">OUR MISSION</span>
+        <h1>Built By Lifters, Runners & Everyday Athletes</h1>
+        <p>Founded to bridge the gap between commercial-grade durability and everyday affordability, PulseFit equips home gyms and studio athletes with gear that lasts.</p>
+        <p>Every batch of our Power Protein undergoes third-party purity screening, and every stitch of our AeroFlex apparel is stress-tested for high-sweat, high-mobility training.</p>
+        <div class="stats-row">
+          <div><strong>10,000+</strong><span>Orders Shipped</span></div>
+          <div><strong>100%</strong><span>Authentic Supplements</span></div>
+          <div><strong>24/7</strong><span>AI & GCash Support</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80" alt="PulseFit Team and Training Studio" class="rounded-img" />
+      </div>
+    </div>
+  </main>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Fitness Cart</h3>
+      <button id="closeCartBtn" class="close-btn">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: ₱<span id="cartTotal">0</span></div>
+      <button id="proceedCheckoutBtn" class="btn btn-primary btn-block">Proceed to GCash Checkout</button>
+    </div>
+  </aside>
+
+  <div class="ai-widget">
+    <button id="aiToggleBtn" class="ai-toggle">💬 AI Fitness Coach</button>
+    <div id="aiChatBox" class="ai-chat-box" aria-hidden="true">
+      <div class="ai-header"><span>PulseFit AI Advisor</span><button id="aiCloseBtn">&times;</button></div>
+      <div id="aiMessages" class="ai-messages"><div class="ai-msg bot">Hello! Ask me about PulseFit's products or training tips.</div></div>
+      <form id="aiForm" class="ai-input-row"><input type="text" id="aiInput" placeholder="Ask a question..." required /><button type="submit">Send</button></form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p class="copyright">&copy; 2026 PulseFit Gear & Nutrition. All rights reserved.</p>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script src="js/ai-assistant.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Fitness Gear, Outfits & Power Protein | PulseFit</title>
+  <meta name="description" content="Browse our complete catalog of dumbbells, powerlifting belts, compression workout outfits, and whey protein isolates." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">PULSE<span>FIT</span></a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn">Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="section container">
+    <div class="catalog-header">
+      <h1>Fitness Catalog</h1>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Gear">Fitness Gear</button>
+        <button class="filter-btn" data-category="Outfit">Outfits</button>
+        <button class="filter-btn" data-category="Protein">Power Protein</button>
+      </div>
+    </div>
+
+    <div id="catalogGrid" class="product-grid">
+      <p class="loading-text">Loading products...</p>
+    </div>
+  </main>
+
+  <!-- Shared Cart Drawer, Checkout Modal & AI Widget -->
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Fitness Cart</h3>
+      <button id="closeCartBtn" class="close-btn">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: ₱<span id="cartTotal">0</span></div>
+      <button id="proceedCheckoutBtn" class="btn btn-primary btn-block">Proceed to GCash Checkout</button>
+    </div>
+  </aside>
+
+  <div id="checkoutModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModalBtn" class="close-btn">&times;</button>
+      <h2>Secure GCash QR Checkout</h2>
+      <div class="gcash-box">
+        <div id="gcashQrContainer" class="qr-wrapper"></div>
+        <p><strong>Merchant:</strong> PULSEFIT ENTERPRISES | <strong>GCash:</strong> 0917-555-0199</p>
+        <p class="amount-highlight">Amount Due: ₱<span id="modalTotal">0</span></p>
+      </div>
+      <form id="checkoutForm" class="checkout-form">
+        <input type="text" id="custName" placeholder="Full Name" required />
+        <input type="email" id="custEmail" placeholder="Email Address" required />
+        <input type="tel" id="custPhone" placeholder="Mobile Number" required />
+        <input type="text" id="custAddress" placeholder="Delivery Address" required />
+        <select id="paymentMethod">
+          <option value="GCash QR">GCash QR Payment</option>
+          <option value="Cash on Delivery">Cash on Delivery (COD)</option>
+        </select>
+        <input type="text" id="gcashRef" placeholder="13-Digit GCash Reference No." required />
+        <button type="submit" id="submitOrderBtn" class="btn btn-primary btn-block">Confirm & Place Order</button>
+      </form>
+      <div id="orderFeedback" class="feedback-msg"></div>
+    </div>
+  </div>
+
+  <div class="ai-widget">
+    <button id="aiToggleBtn" class="ai-toggle">💬 AI Fitness Coach</button>
+    <div id="aiChatBox" class="ai-chat-box" aria-hidden="true">
+      <div class="ai-header">
+        <span>PulseFit AI Advisor</span>
+        <button id="aiCloseBtn">&times;</button>
+      </div>
+      <div id="aiMessages" class="ai-messages">
+        <div class="ai-msg bot">Not sure which supplement or gear fits your routine? Ask me!</div>
+      </div>
+      <form id="aiForm" class="ai-input-row">
+        <input type="text" id="aiInput" placeholder="Ask about protein, gear..." required />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p class="copyright">&copy; 2026 PulseFit Gear & Nutrition. All rights reserved.</p>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script src="js/ai-assistant.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

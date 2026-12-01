@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "id": "PF-001",
+      "name": "IsoWhey Power Protein (2lbs - Chocolate)",
+      "category": "Protein",
+      "price": 1850,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=600&q=80",
+      "description": "25g pure whey isolate per scoop with zero added sugar for rapid muscle recovery."
+    },
+    {
+      "id": "PF-002",
+      "name": "Pro-Grip Adjustable Dumbbells (Pair)",
+      "category": "Gear",
+      "price": 3200,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=80",
+      "description": "Space-saving 5kg to 24kg quick-lock dumbbells with knurled anti-slip steel handles."
+    },
+    {
+      "id": "PF-003",
+      "name": "AeroFlex Compression Training Set",
+      "category": "Outfit",
+      "price": 1290,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80",
+      "description": "Moisture-wicking 4-way stretch athletic top and shorts engineered for high-intensity workouts."
+    },
+    {
+      "id": "PF-004",
+      "name": "Creatine Monohydrate Micronized (300g)",
+      "category": "Protein",
+      "price": 950,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&w=600&q=80",
+      "description": "100% pure pharmaceutical-grade creatine for explosive strength and endurance."
+    },
+    {
+      "id": "PF-005",
+      "name": "Heavy-Duty Lever Lifting Belt",
+      "category": "Gear",
+      "price": 2100,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80",
+      "description": "10mm suede leather powerlifting belt for maximum core stability during heavy lifts."
+    },
+    {
+      "id": "PF-006",
+      "name": "Seamless Sculpt Gym Leggings",
+      "category": "Outfit",
+      "price": 1150,
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=600&q=80",
+      "description": "Squat-proof high-waisted compression leggings with breathable mesh panels."
+    }
+  ],
+  "orders": [],
+  "inquiries": []
+}

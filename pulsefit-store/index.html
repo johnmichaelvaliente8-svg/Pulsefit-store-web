@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseFit | Premium Fitness Gear, Athletic Outfits & Power Protein</title>
+  <meta name="description" content="Shop high-performance fitness gear, compression gym outfits, and pure whey power protein at PulseFit. Fast delivery and secure GCash QR checkout." />
+  <meta name="keywords" content="fitness gear, gym outfits, whey protein, creatine, adjustable dumbbells, workout clothes" />
+  <meta property="og:title" content="PulseFit | Fitness Gear, Outfits & Power Protein" />
+  <meta property="og:description" content="Upgrade your training with pro-grade equipment, breathable gym wear, and clean sports nutrition." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "PulseFit Gear & Nutrition",
+    "description": "Online store for fitness gear, athletic outfits, and power protein supplements.",
+    "currenciesAccepted": "PHP",
+    "paymentAccepted": "GCash, Cash on Delivery"
+  }
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">PULSE<span>FIT</span></a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn">
+        Cart (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">NEW 2026 PERFORMANCE LINE</span>
+          <h1>Fuel Your Strength. Gear Your Grind.</h1>
+          <p>Pro-grade lifting equipment, sweat-wicking athletic apparel, and lab-tested power protein delivered straight to your door.</p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-primary">Shop Collection</a>
+            <a href="about.html" class="btn btn-outline">Our Story</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Athlete training with PulseFit gear" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section container">
+      <h2 class="section-title">Shop By Category</h2>
+      <div class="category-grid">
+        <a href="products.html?cat=Gear" class="category-card">
+          <h3>Fitness Gear</h3>
+          <p>Dumbbells, lifting belts & resistance tools</p>
+        </a>
+        <a href="products.html?cat=Outfit" class="category-card">
+          <h3>Athletic Outfits</h3>
+          <p>Compression sets, seamless leggings & tees</p>
+        </a>
+        <a href="products.html?cat=Protein" class="category-card">
+          <h3>Power Protein</h3>
+          <p>Whey isolate, creatine & recovery blends</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products (Dynamically Loaded from Google Drive JSON) -->
+    <section class="section bg-light">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Best-Sellers</h2>
+          <a href="products.html" class="link-arrow">View All Products &rarr;</a>
+        </div>
+        <div id="featuredProducts" class="product-grid">
+          <p class="loading-text">Loading live catalog from PulseFit database...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews & Testimonials -->
+    <section class="section container">
+      <h2 class="section-title">Verified Athlete Reviews</h2>
+      <div class="reviews-grid" id="reviewsContainer">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The IsoWhey Chocolate mixes effortlessly with zero bloating, and GCash QR checkout took less than a minute."</p>
+          <h4>— Marco D., Powerlifter</h4>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"AeroFlex compression sets stay cool even during humid outdoor runs. Best athletic fit I have owned."</p>
+          <h4>— Clarisse R., CrossFit Athlete</h4>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Adjustable dumbbells arrived well-packaged in 2 days. Solid grip and super easy weight switching."</p>
+          <h4>— Jayson T., Home Gym Builder</h4>
+        </article>
+      </div>
+
+      <!-- Interactive Review Submission -->
+      <div class="review-form-box">
+        <h3>Leave a Customer Review</h3>
+        <form id="reviewForm" class="inline-form">
+          <input type="text" id="reviewerName" placeholder="Your Name" required />
+          <select id="reviewRating" aria-label="Rating">
+            <option value="★★★★★">5 Stars (★★★★★)</option>
+            <option value="★★★★☆">4 Stars (★★★★☆)</option>
+          </select>
+          <input type="text" id="reviewText" placeholder="Share your experience with our gear or protein..." required />
+          <button type="submit" class="btn btn-primary">Post Review</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart & GCash QR Checkout Drawer -->
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Fitness Cart</h3>
+      <button id="closeCartBtn" class="close-btn">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: ₱<span id="cartTotal">0</span></div>
+      <button id="proceedCheckoutBtn" class="btn btn-primary btn-block">Proceed to GCash Checkout</button>
+    </div>
+  </aside>
+
+  <!-- GCash Payment Modal -->
+  <div id="checkoutModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModalBtn" class="close-btn">&times;</button>
+      <h2>Secure GCash QR Checkout</h2>
+      <p class="modal-sub">Scan the QR code below using your GCash app, pay the exact total, and enter your Reference Number.</p>
+
+      <div class="gcash-box">
+        <div id="gcashQrContainer" class="qr-wrapper"></div>
+        <p><strong>Merchant:</strong> PULSEFIT ENTERPRISES</p>
+        <p><strong>GCash Number:</strong> 0917-555-0199</p>
+        <p class="amount-highlight">Amount Due: ₱<span id="modalTotal">0</span></p>
+      </div>
+
+      <form id="checkoutForm" class="checkout-form">
+        <input type="text" id="custName" placeholder="Full Name" required />
+        <input type="email" id="custEmail" placeholder="Email Address (for receipt)" required />
+        <input type="tel" id="custPhone" placeholder="Mobile Number (09XX...)" required />
+        <input type="text" id="custAddress" placeholder="Complete Delivery Address" required />
+        <select id="paymentMethod">
+          <option value="GCash QR">GCash QR Payment (Instant Verification)</option>
+          <option value="Cash on Delivery">Cash on Delivery (COD)</option>
+        </select>
+        <input type="text" id="gcashRef" placeholder="13-Digit GCash Reference No. (Required for GCash)" required />
+        <button type="submit" id="submitOrderBtn" class="btn btn-primary btn-block">Confirm & Place Order</button>
+      </form>
+      <div id="orderFeedback" class="feedback-msg"></div>
+    </div>
+  </div>
+
+  <!-- Embedded AI Fitness Coach Widget -->
+  <div class="ai-widget">
+    <button id="aiToggleBtn" class="ai-toggle">💬 AI Fitness Coach</button>
+    <div id="aiChatBox" class="ai-chat-box" aria-hidden="true">
+      <div class="ai-header">
+        <span>PulseFit AI Advisor</span>
+        <button id="aiCloseBtn">&times;</button>
+      </div>
+      <div id="aiMessages" class="ai-messages">
+        <div class="ai-msg bot">Hi! Need help picking the right whey protein, lifting gear, or outfit size? Ask me anything!</div>
+      </div>
+      <form id="aiForm" class="ai-input-row">
+        <input type="text" id="aiInput" placeholder="Ask about protein, gear..." required />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>PULSEFIT</h3>
+        <p>Your trusted partner for strength equipment, athletic apparel, and clean nutrition.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="products.html">Shop All</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact & Support</a>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 PulseFit Gear & Nutrition. All rights reserved.</p>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script src="js/ai-assistant.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
